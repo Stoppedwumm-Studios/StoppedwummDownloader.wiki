@@ -27,4 +27,5 @@ Obviously you need to enter your file name (that's what the brain is for ;) )
 
 ### For the Mac nerds
 > Why aren't you making a .app file 🤓 🤓 🤓 
+
 Because I automated building the app, now shut up.
