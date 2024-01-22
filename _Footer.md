@@ -1,6 +1,6 @@
 ## Info
-[Releases](https://github.com/Stoppedwumm/StoppedwummDownloader/releases/tag/latest)
-[Website](https://stoppedwumm.github.io/StoppedwummDownloader/)
+[Releases](https://github.com/Stoppedwumm-Studios/StoppedwummDownloader/releases/tag/latest)
+[Website](https://stoppedwumm-studios.github.io/StoppedwummDownloader/)
 
 ## Stoppedwumm-Studios
 [Website](https://stoppedwumm-studios.github.io/)
