@@ -8,6 +8,7 @@ How to install this onto a windows and a macOS Machine.
 * A Keyboard and mouse (surprise surprise)
 * A working OS
 * A internet connection
+* (For Windows) Python installed with pip
 
 # 2 Prepare
 ## 2.1 Download the latest release
@@ -15,7 +16,8 @@ This is up to you, you can do it over usb, satellite, cable monster or just simp
 
 # 3 Run it
 ## 3.1 Windows
-Double Click or how you prefer it.
+1. Run pip install -r requirements.txt
+2. Run thep .py file
 
 ## 3.2 MacOS
 Because Apple is a team full of idiots, we have to grant permission ourself. Download the Mac app, then open your terminal, navigate into your folder and run
